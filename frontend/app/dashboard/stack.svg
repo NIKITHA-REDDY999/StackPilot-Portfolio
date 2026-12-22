@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="stack" viewBox="0 0 540 270" role="img" aria-label="Exploded view of the application, Docker container and local host">
+<defs>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r=".7" fill="#85837c" opacity=".4">
+</circle>
+</pattern>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+<path d="M0 4L4 0" stroke="#817e75" stroke-width=".8">
+</path>
+</pattern>
+</defs>
+<rect width="540" height="270" fill="url(#dots)">
+</rect>
+<g fill="none" stroke="#adaba2" stroke-width=".8" stroke-dasharray="4 4">
+<path d="M119 9V258">
+</path>
+<path d="M241 9V258">
+</path>
+<path d="M363 9V258">
+</path>
+<path d="M63 153l201 111 166-90M48 114L244 6l182 101M81 210l320-177M87 33l321 177">
+</path>
+</g>
+<path d="M106 197l123 68 125-69-124-67z" fill="url(#hatch)" opacity=".5">
+</path>
+<g class="plate" style="translate:none">
+<g transform="translate(241 177)" stroke="#252527" stroke-linejoin="round" stroke-width="1.25">
+<path d="M-122 0L0 66 122 0v17L0 83l-122-66Z" fill="#393a3c">
+</path>
+<path d="M0 66L122 0v17L0 83Z" fill="#202125">
+</path>
+<path d="M14 64v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M18 61.84v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M22 59.68v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M26 57.519999999999996v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M30 55.36v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M34 53.2v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M38 51.04v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M42 48.879999999999995v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M46 46.72v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M50 44.56v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M54 42.4v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M58 40.239999999999995v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M62 38.08v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M66 35.92v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M70 33.76v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M74 31.599999999999994v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M78 29.439999999999998v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M82 27.28v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M86 25.119999999999997v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M90 22.959999999999994v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M94 20.799999999999997v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M98 18.64v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M102 16.479999999999997v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M106 14.319999999999993v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<path d="M110 12.159999999999997v9" stroke="#92928f" stroke-width="1.6">
+</path>
+<circle cx="-109" cy="15" r="1.8" fill="#48cd93" stroke="none">
+</circle>
+<circle cx="-102" cy="18.8" r="1.8" fill="#aaa" stroke="none">
+</circle>
+<circle cx="-95" cy="22.6" r="1.8" fill="#aaa" stroke="none">
+</circle>
+<path d="M-63 37l43 23v8l-43-23z" fill="#111">
+</path>
+<path d="M-122 0L0-66 122 0 0 66Z" fill="#6e6c68">
+</path>
+<path d="M-111 0L0-60 111 0 0 60Z" stroke-width=".8" stroke="#aaa79e" fill="none">
+</path>
+</g>
+<g transform="translate(0 186)" fill="#353637">
+<path d="M355 0h24l15 -15h24" stroke="currentColor" stroke-width="1" fill="none">
+</path>
+<circle cx="355" r="3" fill="currentColor" stroke="#fff">
+</circle>
+<text x="427" y="-11" font-size="14" font-family="Segoe UI, sans-serif" font-weight="650">Host</text>
+</g>
+</g>
+<g class="plate" style="translate:none">
+<g transform="translate(241 123)" stroke="#252527" stroke-linejoin="round" stroke-width="1.25">
+<path d="M-122 0L0 66 122 0v17L0 83l-122-66Z" fill="#e34718">
+</path>
+<path d="M0 66L122 0v17L0 83Z" fill="#ad3411">
+</path>
+<path d="M14 64v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M18 61.84v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M22 59.68v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M26 57.519999999999996v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M30 55.36v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M34 53.2v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M38 51.04v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M42 48.879999999999995v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M46 46.72v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M50 44.56v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M54 42.4v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M58 40.239999999999995v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M62 38.08v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M66 35.92v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M70 33.76v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M74 31.599999999999994v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M78 29.439999999999998v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M82 27.28v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M86 25.119999999999997v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M90 22.959999999999994v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M94 20.799999999999997v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M98 18.64v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M102 16.479999999999997v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M106 14.319999999999993v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M110 12.159999999999997v9" stroke="#292826" stroke-width="1.6">
+</path>
+<circle cx="-109" cy="15" r="1.8" fill="#48cd93" stroke="none">
+</circle>
+<circle cx="-102" cy="18.8" r="1.8" fill="#2e3031" stroke="none">
+</circle>
+<circle cx="-95" cy="22.6" r="1.8" fill="#2e3031" stroke="none">
+</circle>
+<path d="M-63 37l43 23v8l-43-23z" fill="#303033">
+</path>
+<path d="M-122 0L0-66 122 0 0 66Z" fill="#ff602e">
+</path>
+<path d="M-111 0L0-60 111 0 0 60Z" stroke-width=".8" stroke="#a72a09" fill="none">
+</path>
+</g>
+<g transform="translate(0 132)" fill="#353637">
+<path d="M355 0h24l15 -15h24" stroke="currentColor" stroke-width="1" fill="none">
+</path>
+<circle cx="355" r="3" fill="#ff602e" stroke="#fff">
+</circle>
+<text x="427" y="-11" font-size="14" font-family="Segoe UI, sans-serif" font-weight="650">Container</text>
+</g>
+</g>
+<g class="plate" style="translate:none">
+<g transform="translate(241 69)" stroke="#252527" stroke-linejoin="round" stroke-width="1.25">
+<path d="M-122 0L0 66 122 0v17L0 83l-122-66Z" fill="#dedcd3">
+</path>
+<path d="M0 66L122 0v17L0 83Z" fill="#bbb9b0">
+</path>
+<path d="M14 64v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M18 61.84v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M22 59.68v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M26 57.519999999999996v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M30 55.36v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M34 53.2v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M38 51.04v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M42 48.879999999999995v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M46 46.72v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M50 44.56v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M54 42.4v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M58 40.239999999999995v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M62 38.08v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M66 35.92v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M70 33.76v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M74 31.599999999999994v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M78 29.439999999999998v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M82 27.28v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M86 25.119999999999997v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M90 22.959999999999994v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M94 20.799999999999997v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M98 18.64v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M102 16.479999999999997v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M106 14.319999999999993v9" stroke="#292826" stroke-width="1.6">
+</path>
+<path d="M110 12.159999999999997v9" stroke="#292826" stroke-width="1.6">
+</path>
+<circle cx="-109" cy="15" r="1.8" fill="#48cd93" stroke="none">
+</circle>
+<circle cx="-102" cy="18.8" r="1.8" fill="#2e3031" stroke="none">
+</circle>
+<circle cx="-95" cy="22.6" r="1.8" fill="#2e3031" stroke="none">
+</circle>
+<path d="M-63 37l43 23v8l-43-23z" fill="#303033">
+</path>
+<path d="M-122 0L0-66 122 0 0 66Z" fill="#faf9f2">
+</path>
+<path d="M-111 0L0-60 111 0 0 60Z" stroke-width=".8" stroke="#aaa79e" fill="none">
+</path>
+<g transform="matrix(1 .54 -1 .54 0 0)">
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 -54h108M-54 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 -45h108M-45 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 -36h108M-36 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 -27h108M-27 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 -18h108M-18 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 -9h108M-9 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 0h108M0 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 9h108M9 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 18h108M18 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 27h108M27 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 36h108M36 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 45h108M45 -54v108">
+</path>
+<path stroke="#c5c2b7" stroke-width=".7" d="M-54 54h108M54 -54v108">
+</path>
+<rect x="-34" y="-34" width="68" height="68" rx="8" fill="#28272b">
+</rect>
+<path d="M-11-11l-12 11 12 11M11-11L23 0 11 11M5-20L-5 20" stroke="#fffaf1" stroke-width="5" fill="none">
+</path>
+<circle cx="-47" cy="-47" r="2" fill="#28272b">
+</circle>
+<circle cx="-47" cy="47" r="2" fill="#28272b">
+</circle>
+<circle cx="47" cy="-47" r="2" fill="#28272b">
+</circle>
+<circle cx="47" cy="47" r="2" fill="#28272b">
+</circle>
+</g>
+</g>
+<g transform="translate(0 78)" fill="#353637">
+<path d="M355 0h24l15 -15h24" stroke="currentColor" stroke-width="1" fill="none">
+</path>
+<circle cx="355" r="3" fill="currentColor" stroke="#fff">
+</circle>
+<text x="427" y="-11" font-size="14" font-family="Segoe UI, sans-serif" font-weight="650">Application</text>
+</g>
+</g>
+</svg>

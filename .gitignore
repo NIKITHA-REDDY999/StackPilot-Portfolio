@@ -1,0 +1,71 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─── Node ─────────────────────────────────────────────────────────────────────
+node_modules/
+.pnpm-store/
+.next/
+.next-stackpilot/
+.next-verify-*/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# ─── Environment files ────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env.*.example
+.npmrc
+.pypirc
+.netrc
+credentials.json
+secrets.json
+*.key
+*.dpapi
+*.pem
+*.pfx
+*.p12
+
+# ─── StackPilot runtime data (must live in %LOCALAPPDATA%\StackPilot) ─────────
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+workspaces/
+*.log
+*.log.*
+*.log-*
+launcher-logs/
+.bootstrap-*.html
+
+# ─── IDE / OS ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# ─── Test / coverage ──────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.stackpilot-qa-*/
+.launcher-debug-*/
+.phase2-smoke-*/
+/.kilo/
+/docs/screenshots/phase-*/
+/docs/screenshots/pre-phase-*/
